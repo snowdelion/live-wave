@@ -11,7 +11,6 @@ export function OAuthButtons() {
     const appUrl = process.env.NEXT_PUBLIC_APP_URL || ''
     const isHttps = currentOrigin.startsWith('https:')
     const isMatch = currentOrigin === appUrl
-
     setDomainOk(isHttps && isMatch)
   }, [])
 
